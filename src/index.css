@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Premium E-Bike Store Design System - High Contrast Black & White Theme */
+
+@layer base {
+  :root {
+    /* High Contrast Professional Theme */
+    --background: 0 0% 6%;
+    --foreground: 0 0% 95%;
+
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 0 0% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    /* White Primary for Better Contrast */
+    --primary: 0 0% 92%;
+    --primary-foreground: 0 0% 8%;
+    --primary-glow: 0 0% 25%;
+
+    /* Medium Gray Secondary for Better Readability */
+    --secondary: 0 0% 20%;
+    --secondary-foreground: 0 0% 92%;
+
+    /* Improved Muted with Better Contrast */
+    --muted: 0 0% 14%;
+    --muted-foreground: 0 0% 75%;
+
+    /* High Contrast Accent for Better Button Visibility */
+    --accent: 0 0% 20%;
+    --accent-foreground: 0 0% 95%;
+
+    /* Danger */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* Improved Borders & Inputs for Better Button Visibility */
+    --border: 0 0% 35%;
+    --input: 0 0% 16%;
+    --ring: 0 0% 60%;
+
+    /* Softer Professional Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(0 0% 8%), hsl(0 0% 20%));
+    --gradient-dark: linear-gradient(135deg, hsl(0 0% 6%), hsl(0 0% 12%));
+    --gradient-card: linear-gradient(135deg, hsl(0 0% 10%), hsl(0 0% 14%));
+    --gradient-hero: linear-gradient(135deg, hsl(0 0% 6%) 0%, hsl(0 0% 16% / 0.9) 100%);
+
+    /* Softer Shadows & Effects */
+    --shadow-electric: 0 0 30px hsl(0 0% 0% / 0.4);
+    --shadow-card: 0 8px 25px -8px hsl(0 0% 0% / 0.6);
+    --shadow-glow: 0 0 25px hsl(0 0% 30% / 0.5);
+
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-bounce: all 0.4s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 12px;
+
+    /* Success & Warning with Better Contrast */
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 98%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}

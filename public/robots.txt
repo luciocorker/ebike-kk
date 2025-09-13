@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# KK E-Bikes - Premium Electric Bikes in South Africa
+# Allow all search engines to crawl our e-bike store
+
+Sitemap: https://kkebikes.co.za/sitemap.xml
